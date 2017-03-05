@@ -1,4 +1,3 @@
 ### API interface definition
 Detailed interface definition.
-
-![Worker](../docs/images/firefly_worker.png )
+[[https://github.com/celian-garcia/firefly/blob/master/docs/images/firefly_worker.png]]
