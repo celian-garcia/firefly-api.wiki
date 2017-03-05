@@ -7,3 +7,4 @@ Each module is independant from other modules and can have or not its own databa
 <img src="https://github.com/celian-garcia/firefly/blob/master/docs/images/MainArchitecture.png"/>
 
 ### Sequence Diagram
+<img src="https://github.com/celian-garcia/firefly/blob/master/docs/images/firefly_worker.png" width="130" />
