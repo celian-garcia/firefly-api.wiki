@@ -1,4 +1,4 @@
 ### API interface definition
 Detailed interface definition.
 
-![Worker](firefly/docs/images/firefly_worker.png )
+![Worker](../docs/images/firefly_worker.png )
