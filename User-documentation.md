@@ -1,2 +1,2 @@
-### Installation
-Detailed description of installation instructions.
+### API interface definition
+Detailed interface definition.
