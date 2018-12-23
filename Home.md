@@ -1,6 +1,6 @@
 Welcome to the firefly wiki!
-
-- [Architecture](Architecture)
+- [Overall architecture](Overall-architecture)
+- [Server architecture](Architecture)
     - [General architecture](Architecture#general-architecture)
     - [Sequence diagram](Architecture#sequence-diagram)
 - [Docker architecture](../Docker-architecture)
